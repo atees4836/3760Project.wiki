@@ -4,4 +4,4 @@ Welcome to the 3760Project wiki!
 
 [Zube - Kanban Board](https://zube.io/atees4836/3760-project/w/workspace-1/kanban)
 
-[Questions](https://github.com/atees4836/3760Project/wiki/Questions-for-the-Great-Nikitenko)
+[Questions](https://github.com/atees4836/3760Project/wiki/Questions-for-the-Nikitenko)

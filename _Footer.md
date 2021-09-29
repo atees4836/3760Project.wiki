@@ -1,1 +1,0 @@
-<footer><h3 style="background-color: red">J.A.A.C.</h3></footer>

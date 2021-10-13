@@ -3,7 +3,7 @@ Welcome to the 3760Project wiki!
 [Google Drive Link](https://drive.google.com/drive/folders/1yQFHN8FFbL64bE81cIqIl5xFrPBfTn9t?usp=sharing)
 This stores brainstorming work and written documents for milestone submissions.
 
-[Zube - Kanban Board](https://zube.io/atees4836/3760-project/w/workspace-1/kanban)
+[Zube - Kanban Board](https://zube.io/atees4836/3760-project/w/project-overview/kanban)
 We are using the Zube Github marketplace app as our to-do tracking. Click this link and log in with github to get access to the board.
 
 [Questions](https://github.com/atees4836/3760Project/wiki/Questions-for-the-Nikitenko)

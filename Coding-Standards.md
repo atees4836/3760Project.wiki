@@ -29,6 +29,6 @@
 
 15. Comment describing function utility before each function 
 
-Code standards referenced from:
-https://www.geeksforgeeks.org/c-sharp-coding-standards/ 
-https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+Code standards referenced from: <br>
+https://www.geeksforgeeks.org/c-sharp-coding-standards/ <br>
+https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions 

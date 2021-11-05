@@ -6,7 +6,7 @@ This stores brainstorming work and written documents for milestone submissions.
 [Zube - Kanban Board for User Story Development](https://zube.io/atees4836/3760-project/w/project-overview/kanban)
 We are using the Zube Github marketplace app as our to-do tracking. Click this link and log in with github to get access to the board.
 
-[Testing Board - Zube](https://zube.io/atees4836/3760-project/w/sprint-1-testing/kanban)
+[Testing Board - Zube](https://zube.io/atees4836/3760-project/w/sprint-2-testing/kanban)
 
 [Questions](https://github.com/atees4836/3760Project/wiki/Questions-for-the-Nikitenko)
 
